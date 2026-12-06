@@ -1,0 +1,30 @@
+[
+  {
+    "id": "REG-20261203-AF72",
+    "name": "elsa",
+    "birth": "2026-12-10",
+    "number": "9876543219",
+    "rasi": "",
+    "star": "",
+    "purpose": "hi hello",
+    "status": "pending",
+    "appointmentDate": "",
+    "adminNotes": "",
+    "createdAt": "2026-12-03T15:56:52.061Z",
+    "updatedAt": "2026-12-03T15:56:52.061Z"
+  },
+  {
+    "id": "REG-20261203-A3D1",
+    "name": "rane",
+    "birth": "2005-10-14",
+    "number": "8976543216",
+    "rasi": "mesam",
+    "star": "ketta",
+    "purpose": "health and professional",
+    "status": "pending",
+    "appointmentDate": "",
+    "adminNotes": "",
+    "createdAt": "2026-12-03T16:18:43.157Z",
+    "updatedAt": "2026-12-03T16:18:43.157Z"
+  }
+]
